@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "upstreamRepository": "rtk-ai/rtk",
-  "version": "1.3.0",
-  "tag": "v1.3.0",
-  "commit": "b3693b49c56ce2bf8d6529600a8a586345a6f226",
+  "version": "1.4.0",
+  "tag": "v1.4.0",
+  "commit": "53db0fe8254ac6589b4c7f8ff8e4d00b880a3a56",
   "generatorCommand": "rtk init -g --agent pi --no-patch",
   "upstreamSourcePath": "hooks/pi/rtk.ts",
   "generatedSourceSha256": "d2ff21c9339c6ec8c23f6bff6d13f36cc1383048bfe408ad5e09e6b4b2209d90",
